@@ -48,4 +48,4 @@ HyperMD imbeds [MathJax](https://www.mathjax.org/) into your html document, appl
 
 ## Syntax Highlighting
 
-HyperMD makes use of [Highlighjs](https://highlightjs.org/) to syntax highlight the code blocks, but not code inlines. To activate highlightjs, make sure to use `::highlight default` to set the highlight style, and the rest should happen automatically.
+HyperMD makes use of [Highlighjs](https://highlightjs.org/) to syntax highlight the code blocks, but not code inlines. To activate highlightjs, make sure to use `::highlight default` (or replace 'default' with your favorite highlighting theme) to set the highlight style, and the rest should happen automatically.

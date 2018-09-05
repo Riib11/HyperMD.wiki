@@ -7,10 +7,10 @@ HyperMD is meant to be a versatile markdown dialect meant to cater to the web, a
 ## Styles
 
 - headers: `# header 1`, `## header 2`, ..., `##### header 5`
-- italic: `_ italic _`
-- bold: `* bold *`
-- code inline: \` code inline \`
-- math inline: `$ math inline $`
+- italic: `_italic_`
+- bold: `*bold*`
+- code inline: \`code inline\`
+- math inline: `$math inline$`
 
 ## Line-tags
 

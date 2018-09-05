@@ -1,4 +1,4 @@
-HyperMD is meant to be a versatile markdown dialect meant to cater to the web, along with a few other useful tweaks. Below is all the information you need to get started.
+HyperMD is a versatile markdown dialect that caters to HTML compilation, along with a few other useful tweaks. Below is all the information you need to get started.
 
 ## Text Formatting
 
